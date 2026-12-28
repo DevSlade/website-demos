@@ -14,12 +14,6 @@ Download the folder and open `index.html`. It's plain HTML, CSS and JavaScript, 
 
 The forms are for show. They don't send or store anything you type.
 
-## How it was made
-
-I set the requirements, directed AI coding agents to build them, and tested the results.
-
 ## License
 
-Copyright (c) 2026 James Stewart (DevSlade). All rights reserved. You're welcome to read it and try it, but not to reuse or sell it. See [LICENSE](LICENSE).
-
-More of my work: [jamesstewartdev.github.io](https://jamesstewartdev.github.io/)
+© 2026 James Stewart. All rights reserved. You can read it and try it, but please don't reuse or sell it. See [LICENSE](LICENSE).
